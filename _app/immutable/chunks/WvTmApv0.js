@@ -1,0 +1,1 @@
+import{c as l,h as d,a as c}from"./CcUpf4a2.js";import{a as m}from"./809lgASQ.js";function x(a,t,f,n,h,u){var o,s;if(d&&c(),(o=t.$$host)!=null&&o.$$shadowRoot){const r=l("slot");m(a,r);return}var e=(s=t.$$slots)==null?void 0:s[f],i=!1;e===!0&&(e=t.children,i=!0),e===void 0||e(a,i?()=>n:n)}export{x as s};
