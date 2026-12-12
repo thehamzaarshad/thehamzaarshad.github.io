@@ -1,0 +1,1 @@
+import{t as h}from"./C7YJlRmi.js";import{_ as l,a0 as v,a1 as A,a2 as S,x as C,a3 as m}from"./-fkLF1GU.js";function H(r,p,i,b,t,a){var u=r[l];if(C||u!==i||u===void 0||v){var f=h(i,b,a);(!C||f!==m(r,"class"))&&(f==null?A(r,"class"):r.className=f),r[l]=i}else if(a&&t!==a)for(var o in a){var g=!!a[o];(t==null||g!==!!t[o])&&S(r,o,g)}return a}export{H as s};

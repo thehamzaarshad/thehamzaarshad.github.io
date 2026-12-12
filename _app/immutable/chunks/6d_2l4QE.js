@@ -1,0 +1,1 @@
+import{f as s}from"./BMWd4n-B.js";import{d as i,g as o,t as a}from"./Dyz7P25Q.js";const f=i(),c=e=>{const t=o(s,e);return t===void 0?o(f,e):t};function d(e){const t=String(e||"").replace(/^\/+|\/+$/g,"").split("/").filter(Boolean);for(let n=t.length;n>=0;n--){const r=o(s,a(t.slice(0,n).join("/")));if(r!==void 0)return r!==!1;if(n===0)break}return!0}export{c as s,d as t};

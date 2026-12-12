@@ -1,0 +1,1 @@
+import"./Drq5nBEu.js";import"./BMWd4n-B.js";import{i as e,r as s,b as i,f as m}from"./-fkLF1GU.js";import{s as d}from"./CCI3P-_z.js";var p=m('<div class="sticky bottom-0 -mx-4 space-y-2 border-t border-theme-border bg-theme-bg px-4 py-3"><!></div>');function l(o,t){var r=p(),a=e(r);d(a,t,"default",{}),s(r),i(o,r)}export{l as S};

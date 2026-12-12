@@ -1,0 +1,1 @@
+import{G as r,b as d,x as c,y as u}from"./-fkLF1GU.js";function x(a,t,l,n,h,m){var i,f;if(c&&u(),(i=t.$$host)!=null&&i.$$shadowRoot){const o=r("slot");d(a,o);return}var e=(f=t.$$slots)==null?void 0:f[l],s=!1;e===!0&&(e=t.children,s=!0),e===void 0||e(a,s?()=>n:n)}export{x as s};
