@@ -1,0 +1,1 @@
+import"../chunks/DebvoSIS.js";import"../chunks/Cdyv-C88.js";import{p as a}from"../chunks/DAxBfdrb.js";import{component as r}from"./43.CMUaVW1c.js";function c(t,o){let p=a(o,"data",8);r(t,{get data(){return p()}})}export{c as component};

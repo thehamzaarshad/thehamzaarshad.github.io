@@ -1,0 +1,1 @@
+import{N as n,u,P as i,b8 as o,e as T,b9 as d}from"./vy2ogJVC.js";function b(t,a,r){n(()=>{var s=u(()=>a(t,r==null?void 0:r())||{});if(r&&(s!=null&&s.update)){var f=!1,c={};i(()=>{var e=r();T(e),f&&d(c,e)&&(c=e,s.update(e))},o),f=!0}if(s!=null&&s.destroy)return()=>s.destroy()})}function m(t,a){return t.style.cssText=a,{update(r){t.style.cssText=r}}}export{b as a,m as c};

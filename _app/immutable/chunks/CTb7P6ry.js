@@ -1,0 +1,1 @@
+const o=r=>String(r||"").toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"");function a(r){const s=(r||[]).find(e=>e.slug==="projects"),c=new Set;return(s&&s.items||[]).map((e,n)=>{let t=o(e.title)||"project-"+(n+1);for(;c.has(t);)t+="-"+(n+1);return c.add(t),{...e,slug:t}})}export{a as p};

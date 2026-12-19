@@ -1,0 +1,1 @@
+import{T as r}from"../chunks/_ACa9mr9.js";import{_ as n}from"../chunks/_ACa9mr9.js";import"../chunks/DebvoSIS.js";import"../chunks/Cdyv-C88.js";function e(o){r(o,{})}export{e as component,n as universal};
